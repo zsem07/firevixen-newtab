@@ -1,0 +1,33 @@
+:root {
+  --primary-bg-color: #001;
+  --surface-bg-color: #0a0a22;
+  --surface-bg-color: #0f0f33;
+  --primary-title-color: #003366;
+  --primary-text-color: #7fb2ee;
+  --primary-accent-color: #e85500;
+}
+
+body {
+  background-color: var(--primary-bg-color);
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+
+#title {
+  color: var(--primary-title-color);
+  font-size: 120px;
+  line-height: 1;
+}
+
+#title img {
+  height: 130px;
+}
