@@ -1,6 +1,6 @@
 :root {
   --primary-bg-color: #001;
-  --surface-bg-color: #0a0a22;
+  --surface-bg-color-inactive: #0a0a22;
   --surface-bg-color: #0f0f33;
   --primary-title-color: #003366;
   --primary-text-color: #7fb2ee;
@@ -41,10 +41,30 @@ body {
   width: 400px;
   height: 52px;
   padding: 0 56px 0 24px;
-  background-color: var(--surface-bg-color);
+  background-color: var(--surface-bg-color-inactive);
   border-color: var(--primary-title-color);
   color: var(--primary-text-color);
   border-radius: 26px;
   outline: none;
   font-size: 18px;
+}
+
+.quicklink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  color: var(--primary-text-color);
+  background-color: var(--surface-bg-color-inactive);
+  border: 1px solid var(--primary-title-color);
+  border-radius: 16px;
+  padding: 12px 8px 12px;
+}
+
+.quicklink:hover,
+.quicklink:focus-visible {
+  border-color: var(--primary-text-color);
+  background-color: var(--surface-bg-color);
+  outline: none;
 }
