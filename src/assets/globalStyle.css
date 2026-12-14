@@ -9,11 +9,6 @@
 
 body {
   background-color: var(--primary-bg-color);
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
   font-family:
     system-ui,
     -apple-system,
@@ -22,12 +17,34 @@ body {
     sans-serif;
 }
 
+#app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 #title {
   color: var(--primary-title-color);
   font-size: 120px;
+  font-weight: bold;
   line-height: 1;
 }
 
 #title img {
   height: 130px;
+}
+
+#searchbar {
+  margin-top: 10px;
+  width: 400px;
+  height: 52px;
+  padding: 0 56px 0 24px;
+  background-color: var(--surface-bg-color);
+  border-color: var(--primary-title-color);
+  color: var(--primary-text-color);
+  border-radius: 26px;
+  outline: none;
+  font-size: 18px;
 }
