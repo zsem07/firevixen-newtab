@@ -68,3 +68,10 @@ body {
   background-color: var(--surface-bg-color);
   outline: none;
 }
+
+#shortcuts {
+  margin-top: 20px;
+  display: flex;
+  justify-items: baseline;
+  gap: 15px;
+}
