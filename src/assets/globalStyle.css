@@ -75,3 +75,23 @@ body {
   justify-items: baseline;
   gap: 15px;
 }
+
+.modal-backdrop {
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(232, 85, 0, 0.1);
+}
+
+.modal {
+  background-color: var(--surface-bg-color-inactive);
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid var(--surface-bg-color);
+  width: 60%;
+  border-radius: 16px;
+}
