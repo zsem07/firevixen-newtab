@@ -94,6 +94,7 @@ body {
   border: 1px solid var(--surface-bg-color);
   width: 60%;
   border-radius: 16px;
+  color: var(--primary-text-color);
 }
 
 #settings-button {
@@ -108,4 +109,51 @@ body {
 #settings-button:hover,
 #settings-button:focus-visible {
   scale: 1.2;
+}
+
+#addShortcutForm input,
+#addShortcutForm button,
+.shortcut-form input,
+.shortcut-form button {
+  font: inherit;
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  background-color: var(--surface-bg-color);
+  border: 1px solid var(--primary-title-color);
+  color: var(--primary-text-color);
+  transition: border-color 0.15s;
+}
+
+#addShortcutForm input:hover,
+#addShortcutForm input:focus-visible,
+#addShortcutForm button:hover,
+#addShortcutForm button:focus-visible,
+.shortcut-form input:hover,
+.shortcut-form input:focus-visible,
+.shortcut-form button:hover,
+.shortcut-form button:focus-visible {
+  border-color: var(--primary-accent-color);
+  outline: none;
+}
+
+#addShortcutForm button,
+.shortcut-form button {
+  cursor: pointer;
+}
+
+.shortcut-form button.danger:hover,
+.shortcut-form button.danger:focus-visible {
+  border-color: #e5484d;
+  color: #e5484d;
+}
+
+#addShortcutForm {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+#addShortcutForm input {
+  flex: 1;
+  min-width: 0;
 }
