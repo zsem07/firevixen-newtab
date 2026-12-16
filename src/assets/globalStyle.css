@@ -95,3 +95,17 @@ body {
   width: 60%;
   border-radius: 16px;
 }
+
+#settings-button {
+  background: none;
+  border: none;
+  color: var(--primary-accent-color);
+  position: fixed;
+  top: 30px;
+  right: 30px;
+}
+
+#settings-button:hover,
+#settings-button:focus-visible {
+  scale: 1.2;
+}

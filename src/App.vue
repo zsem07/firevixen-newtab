@@ -10,11 +10,23 @@
       :img="shortcut.img"
     />
   </div>
+  <Modal @close="toggleSettings" v-if="settings">
+    <h1>settings</h1>
+  </Modal>
+  <button id="settings-button" @click="toggleSettings">
+    <i class="material-icons">&#xe8b8;</i>
+  </button>
 </template>
 
 <script setup>
 import { ref } from 'vue'
 import Link from './components/Link.vue'
+import Modal from './components/Modal.vue'
+
+const settings = ref(false)
+function toggleSettings() {
+  settings.value = !settings.value
+}
 
 function loadShortcuts() {
   try {
